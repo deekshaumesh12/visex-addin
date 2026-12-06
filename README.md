@@ -1,6 +1,6 @@
-# VizExcel
+# visexcel
 
-VizExcel is a React + TypeScript Excel task pane add-in. It reads the active cell selection with Office.js, infers a chart recommendation, previews it with Chart.js, and creates an editable native Excel chart from that same selection.
+visexcel is a React + TypeScript Excel task pane add-in. It reads the active cell selection with Office.js, infers a chart recommendation, previews it with Chart.js, and creates an editable native Excel chart from that same selection.
 
 ## Requirements
 
