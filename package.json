@@ -1,0 +1,32 @@
+{
+  "name": "vizexcel",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --configLoader runner --host 0.0.0.0",
+    "start": "concurrently -k \"npm:dev\" \"office-addin-debugging start manifest.xml desktop\"",
+    "stop": "office-addin-debugging stop manifest.xml",
+    "build": "tsc -b && vite build --configLoader runner",
+    "package:release": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/package-release.ps1",
+    "validate:manifest": "office-addin-manifest validate manifest.xml"
+  },
+  "dependencies": {
+    "chart.js": "^4.4.8",
+    "react": "^18.3.1",
+    "react-chartjs-2": "^5.3.0",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/office-js": "^1.0.377",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.2",
+    "office-addin-debugging": "^5.1.6",
+    "office-addin-dev-certs": "^1.13.5",
+    "office-addin-manifest": "^1.13.6",
+    "typescript": "~5.7.3",
+    "vite": "^6.1.0"
+  }
+}
